@@ -20,8 +20,10 @@ Circuit Diagram
 The circuit is designed in LTspice as shown in the record.
 Observation / Output
 
+<img width="752" height="457" alt="image" src="https://github.com/user-attachments/assets/8974852a-939b-4ed6-b541-b051ae3fe731" />
 
 
 The frequency-response graph is obtained from the LTspice simulation window by placing the probe at the required output node.
 Result
 Thus, the frequency response of the Common Emitter configuration circuit using LTspice is simulated and verified. 
+https://drive.google.com/file/d/1oWh36KCggMz9EEH-6qeX1WYq66kNZCbv/view?usp=drive_link
